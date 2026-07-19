@@ -1,0 +1,239 @@
+Total lines in file: 8653
+Line 1: === PAGE 1 ===
+Line 11 (properties): Properties,
+Line 220 (mechanical): mechanical
+Line 276 (limitations): limitations
+Line 304 (ductility): ductility.
+Line 515: === PAGE 2 ===
+Line 524 (mechanical): thermomechanical
+Line 564 (mechanical): mechanical
+Line 582 (ductility): ductility
+Line 908 (mechanical): The  rapid  adoption  of  structural  steel  is  due  to  its  mechanical  properties  and  architectural
+Line 912: === PAGE 3 ===
+Line 923 (mechanical): mechanical
+Line 925 (properties): properties
+Line 946 (ductility): ●  Ductility  and  Seismic  Energy  Dissipation:  Steel  can  undergo  significant  plastic
+Line 1267: === PAGE 4 ===
+Line 1341 (ductility): ductility,
+Line 1343 (corrosion): corrosion
+Line 1360 (mechanical): ●  Mechanical  Properties  &  Strength:  Yield  strength  ranges  from   to  over
+Line 1364 (ductility): ●  Ductility:  High  in  low-carbon  variants  (elongation  )  but  decreases  as  carbon  content  increases
+Line 1366 (corrosion): .  ●  Corrosion  Resistance:  Very  low.  Requires  surface  protection,  such  as  galvanizing  or
+Line 1379: === PAGE 5 ===
+Line 1412 (applications): .  ●  Typical  Applications:  Structural  columns,  hot-rolled  profiles,  base  plates,  and  gusset
+Line 1415 (advantages): .  ●  Advantages:  High  availability,  ease  of  machining,  and  low  cost
+Line 1417 (toughness): .  ●  Disadvantages:  High  susceptibility  to  corrosion  and  low  impact  toughness  at  low
+Line 1425 (mechanical): ●  Mechanical  Properties  &  Strength:  Yield  strength  of   and  tensile
+Line 1429 (ductility): ●  Ductility:  Highly  ductile  (elongation  exceeding  )
+Line 1431 (corrosion): .  ●  Corrosion  Resistance:  Low.  Susceptible  to  rusting  in  humid  environments
+Line 1440 (applications): .  ●  Cost:  Low.  ●  Typical  Applications:  General  structural  shapes  (angles,  channels),  plate  work,  and
+Line 1447 (advantages): .  ●  Advantages:  Formable,  highly  machinable,  and  easy  to  weld
+Line 1449 (advantages): .  ●  Disadvantages:  Low  wear  resistance  and  lower  strength  limits  compared  to  alloyed
+Line 1458 (mechanical): ●  Mechanical  Properties  &  Strength:  Yield  strength  of   and  tensile
+Line 1462 (ductility): ●  Ductility:  Good  ductility  (elongation  )  preserved  through  grain  refinement
+Line 1464 (corrosion): .  ●  Corrosion  Resistance:  Moderate.  Better  than  standard  carbon  steel  due  to  copper  and
+Line 1471: === PAGE 6 ===
+Line 1486 (applications): .  ●  Typical  Applications:  Heavy  structural  columns,  long-span  bridge  girders,  transmission
+Line 1497 (advantages): .  ●  Advantages:  High  strength-to-weight  ratio,  allowing  lighter  profiles  to  carry  identical
+Line 1502 (advantages): .  ●  Disadvantages:  Requires  precise  fabrication  parameters  and  specialized  welding
+Line 1517 (mechanical): ●  Mechanical  Properties  &  Strength:  Yield  strength  of   (up  to
+Line 1521 (ductility): ●  Ductility:  High,  especially  in  austenitic  grades  (elongation  up  to  )
+Line 1543 (applications): .  ●  Typical  Applications:  Facade  brackets,  exposed  structural  elements  in  marine
+Line 1558 (advantages): .  ●  Advantages:  High  aesthetic  finish,  low  maintenance,  and  excellent  high-temperature
+Line 1563 (advantages): .  ●  Disadvantages:  High  material  cost,  high  tool  wear  during  machining,  and  susceptibility  to
+Line 1568 (corrosion): corrosion
+Line 1576 (mechanical): ●  Mechanical  Properties  &  Strength:  Yield  strength  of   and  tensile
+Line 1580 (ductility): ●  Ductility:  Moderate  (elongation  )
+Line 1584: === PAGE 7 ===
+Line 1585 (corrosion): ●  Corrosion  Resistance:  High  in  outdoor  environments.  Forms  a  dense,  protective
+Line 1598 (corrosion): corrosion
+Line 1634 (applications): .  ●  Typical  Applications:  Exposed  structural  frames,  pedestrian  bridges,  exterior  sculptural
+Line 1643 (advantages): .  ●  Advantages:  Eliminates  painting  requirements,  low  maintenance,  and  a  unique
+Line 1648 (corrosion): .  ●  Disadvantages:  Susceptible  to  continuous  corrosion  in  marine  or  humid  environments
+Line 1687 (mechanical): .  ●  Mechanical  Properties  &  Strength:  Extreme  yield  and  tensile  strength  after  heat
+Line 1690 (ductility): .  ●  Ductility:  Low.  Very  brittle  in  its  hardened  state
+Line 1699 (applications): .  ●  Typical  Applications:  Cutting  dies,  drill  bits,  structural  fasteners,  and  punch  blades  used
+Line 1706 (thermal): .  ●  Advantages:  High  wear  resistance,  edge  retention,  and  resistance  to  thermal
+Line 1709 (advantages): .  ●  Disadvantages:  Hard  and  brittle,  making  it  difficult  to  machine  or  use  in  large-scale
+Line 1718 (mechanical): .  ●  Mechanical  Properties  &  Strength:  Yield  strength  typically  ranging  from
+Line 1721 (ductility): .  ●  Ductility:  Good.  Must  meet  bendability  requirements  to  permit  cold  fabrication  of  stirrups
+Line 1725 (corrosion): ●  Corrosion  Resistance:  Low.  Relies  on  the  alkaline  environment  of  concrete  (pH  12-13)
+Line 1727: === PAGE 8 ===
+Line 1728 (corrosion): for  passivation.  Can  be  epoxy-coated  or  galvanized  to  improve  corrosion  resistance  in
+Line 1746 (advantages): ●  Advantages:  Forms  a  strong  composite  bond  with  concrete,  matching  its  coefficient  of
+Line 1747 (thermal): thermal
+Line 1750 (advantages): ●  Disadvantages:  Unprotected  rebar  can  rust,  leading  to  concrete  spalling  and  structural
+Line 1798: === PAGE 9 ===
+Line 1858: === PAGE 10 ===
+Line 1869 (mechanical): Properties  of  Steel  Mechanical  Properties
+Line 1975 (elasticity): where   is  the  Modulus  of  Elasticity  (Young's  Modulus),  which  is  taken  as  a  constant
+Line 1982: === PAGE 11 ===
+Line 2030 (ductility): Ductility  Ductility  is  the  structural  measure  of  steel's  capacity  to  undergo  plastic  elongation  before
+Line 2031 (physical): physical
+Line 2170 (fatigue): fatigue
+Line 2235: === PAGE 12 ===
+Line 2239 (physical): Physical  Properties  Density
+Line 2240 (physical): The  physical  mass  density  of  structural  steel  is  approximately   (
+Line 2246 (thermal): governed  by  the  Coefficient  of  Linear  Thermal  Expansion  ( ),  which  is  approximately:
+Line 2266 (thermal): thermal
+Line 2283 (thermal): thermal
+Line 2300 (conductivity): Electrical  Conductivity
+Line 2301 (conductivity): Steel  exhibits  moderate  electrical  conductivity,  which  is  slightly  reduced  by  galvanizing
+Line 2358 (properties): properties
+Line 2368 (thermal): .  The  thermal  behavior  is  characterized  by
+Line 2374 (elasticity): ●  Modulus  of  Elasticity  Degradation:  The  modulus  of  elasticity  begins  to  decline  above
+Line 2397 (fire): fire-protection
+Line 2406: === PAGE 13 ===
+Line 2407 (fire): boards,  sprays,  or  intumescent  coatings)  to  meet  fire  resistance  ratings
+Line 2409 (thermal): .  ●  Recommended  Diagram:  A  graph  showing  thermal  degradation  curves  of  yield  strength
+Line 2431 (corrosion): corrosion
+Line 2510 (fire): fires
+Line 2525 (thermal): .  In  addition  to  providing  barrier  and  cathodic  sacrificial  protection,  galvanizing  has  thermal
+Line 2526 (advantages): advantages:
+Line 2528 (thermal): ●  Thermal  Emissivity  Reduction:  At  temperatures  below  ,  hot-dip  galvanized
+Line 2540 (fire): fire,
+Line 2560 (fire): .  ●  Fire  Resistance  Classifications:  According  to  Eurocode  3  (EN  1993-1-2:2024),  certain
+Line 2565: === PAGE 14 ===
+Line 2567 (corrosion): corrosion
+Line 2609 (corrosion): corrosion
+Line 2654 (applications): Applications  of  Steel
+Line 2890: === PAGE 15 ===
+Line 2932 (toughness): toughness
+Line 2934 (ductility): .  ●  Structural  Preference:  High  ductility  and  predictability  under  cyclic  fatigue  loading
+Line 3201: === PAGE 16 ===
+Line 3449: === PAGE 17 ===
+Line 3499 (ductility): .  ●  Structural  Preference:  High  ductility  and  durable  connections  allow  components  to  be
+Line 3620 (advantages): .  ●  Advantages:  Distributes  highly  concentrated  column  forces  to  prevent  concrete
+Line 3632 (corrosion): corrosion.
+Line 3643 (advantages): .  ●  Advantages:  Slim  cross-sectional  profiles  carry  high  compressive  loads,  maximizing
+Line 3651 (fire): fire-rated
+Line 3659: === PAGE 18 ===
+Line 3687 (advantages): ●  Advantages:  Lightweight,  dry  construction  that  installs  quickly  and  serves  as  a  safe
+Line 3714 (advantages): .  ●  Advantages:  Significantly  increases  bending  stiffness  while  reducing  steel  framing
+Line 3740 (advantages): .  ●  Advantages:  Spans  wide  column-free  distances  to  create  open,  functional  interior
+Line 3756: === PAGE 19 ===
+Line 3763 (thermal): ●  Architectural  Considerations:  Uninsulated  decks  require  thermal  barrier  assemblies  to
+Line 3787 (advantages): .  ●  Advantages:  High  material  efficiency  and  low  weight  over  long  structural  spans
+Line 3808 (advantages): .  ●  Advantages:  Exceptional  rigidity  and  uniform  load  distribution  with  minimal  structural
+Line 3842 (advantages): .  ●  Advantages:  Simple  fabrication  and  rapid  erection,  providing  wide  clear  spans
+Line 3854: === PAGE 20 ===
+Line 3865 (advantages): ●  Advantages:  Rapid  construction  to  tight  vertical  tolerances  compared  to  cast  concrete
+Line 3892 (thermal): thermal
+Line 3895 (advantages): ●  Advantages:  High  strength  allows  for  minimal  structural  framing  profiles,  maximizing
+Line 3915 (advantages): ●  Advantages:  Highly  adaptable;  supports  heavy  stone,  composite  panels,  or  decorative
+Line 3916: === PAGE 21 ===
+Line 3919 (corrosion): .  ●  Architectural  Considerations:  Requires  robust  corrosion  protection  (such  as  hot-dip
+Line 3937 (advantages): ●  Advantages:  Creates  light,  expressive  architectural  structures  with  minimal  support
+Line 3958 (advantages): .  ●  Advantages:  Critical  for  structural  integrity,  direct  load  transfer,  and  speed  of  erection
+Line 3965 (applications): applications
+Line 3982 (advantages): .  ●  Advantages:  Controls  lateral  building  sway,  drift,  and  structural  buckling
+Line 4007 (advantages): ●  Advantages:  Durable,  highly  impact-resistant  safety  barriers  that  meet  code  force
+Line 4010: === PAGE 22 ===
+Line 4291: === PAGE 23 ===
+Line 4415 (advantages): .  ●  Advantages:  Under  gravity  loads,  all  diagonal  web  members  act  in  tension,  while  only  the
+Line 4443 (advantages): .  ●  Disadvantages:  Under  severe  load  reversals  (such  as  wind  uplift),  the  diagonal  members
+Line 4469 (applications): ●  Span  Range:   (standard  roof  framing)  up  to   (heavy  structural  applications)
+Line 4471 (applications): .  ●  Best  Applications:  Gravity-load-dominated  roofs,  industrial  warehouses,  factories,  and
+Line 4509 (advantages): .  ●  Advantages:  Under  gravity  loads,  the  diagonal  web  members  act  in  compression,  while
+Line 4535 (advantages): .  ●  Disadvantages:  Designing  long  compression  diagonals  requires  larger,  heavier  structural
+Line 4559 (applications): .  ●  Best  Applications:  Uplift-critical  roof  systems,  heavy  industrial  manufacturing  facilities,
+Line 4570: === PAGE 24 ===
+Line 4602 (advantages): .  ●  Advantages:  Highly  uniform  load  distribution  with  fewer  structural  components  compared
+Line 4620 (advantages): .  ●  Disadvantages:  The  diagonal  members  experience  alternating  tension  and  compression
+Line 4657 (applications): .  ●  Best  Applications:  Multi-story  office  floors,  horizontal  crane  gantry  girders,  modular
+Line 4673 (advantages): .  ●  Advantages:  Subdividing  the  chords  into  shorter  compression  panels  reduces  the
+Line 4699 (density): .  ●  Disadvantages:  The  nested  triangular  geometry  increases  joint  density,  which  requires
+Line 4716 (applications): .  ●  Best  Applications:  Steep  pitched  residential  roofs,  light  commercial  framing,  and
+Line 4780 (advantages): .  ●  Advantages:  Extremely  simple  layout  with  minimal  structural  components
+Line 4797 (advantages): .  ●  Disadvantages:  Limited  span  capacity  due  to  high  bending  stresses  in  the  chords  when
+Line 4813 (applications): .  ●  Best  Applications:  Short-span  residential  roofs,  decorative  timber-steel  hybrid  structures,
+Line 4824: === PAGE 25 ===
+Line 4842 (advantages): .  ●  Advantages:  The  twin-post  configuration  provides  wider  span  capacity  than  a  King  Post
+Line 4854 (advantages): .  ●  Disadvantages:  Requires  precise  leveling  and  coordination  of  the  vertical  posts  to
+Line 4871 (applications): .  ●  Best  Applications:  Medium-span  residential  roof  framing,  barns,  small  commercial
+Line 4903 (advantages): .  ●  Advantages:  Highly  efficient  load  distribution  because  the  curved  top  chord  matches  the
+Line 4941 (advantages): ●  Disadvantages:  Roll-curving  structural  profiles  for  the  top  chord  increases  fabrication
+Line 4950 (applications): .  ●  Best  Applications:  Aircraft  hangars,  sports  arenas,  historic  industrial  warehouses,  and
+Line 4988 (advantages): .  ●  Advantages:  Steep  glazed  panels  face  north  (in  the  Northern  Hemisphere)  to  capture
+Line 5024 (advantages): .  ●  Disadvantages:  The  asymmetrical  profile  creates  unbalanced  wind  loads  and  requires
+Line 5058 (applications): .  ●  Best  Applications:  Industrial  workshops,  manufacturing  facilities,  art  studios,  and  textile
+Line 5063: === PAGE 26 ===
+Line 5089 (advantages): .  ●  Advantages:  The  upward-sloping  bottom  chord  creates  a  vaulted,  high-clearance  interior
+Line 5107 (advantages): .  ●  Disadvantages:  The  scissors  configuration  exerts  higher  horizontal  thrust  forces  on  its
+Line 5141 (applications): (spans  can  reach  up  to   in  custom  applications)
+Line 5143 (applications): .  ●  Best  Applications:  Church  vaults,  school  auditoriums,  residential  great  rooms,  and
+Line 5177 (advantages): .  ●  Disadvantages:  The  complex  K-joints  require  extensive  structural  detailing,  precision
+Line 5235 (advantages): .  ●  Advantages:  Spans  in  multiple  directions,  distributing  loads  uniformly  throughout  the
+Line 5247 (advantages): .  ●  Disadvantages:  Highly  statically  indeterminate,  requiring  advanced  computer  modeling
+Line 5266 (applications): .  ●  Best  Applications:  Airport  terminal  roofs,  sports  arenas,  exhibition  pavilions,  airplane
+Line 5279: === PAGE 27 ===
+Line 5321 (toughness): toughness,
+Line 5327 (corrosion): corrosion
+Line 5352 (ductility): ductility
+Line 5362 (mechanical): thermo-mechanical
+Line 5468 (corrosion): corrosion
+Line 5563 (ductility): ductility
+Line 5679: === PAGE 28 ===
+Line 5787 (advantages): advantages:
+Line 6055: === PAGE 29 ===
+Line 6060 (properties): ●  Slide  Title:  Modern  Structural  Steel:  Metallurgy,  Properties,  and  Digital  Fabrication
+Line 6123 (mechanical): mechanical
+Line 6129 (applications): applications,
+Line 6200 (mechanical): mechanical
+Line 6218 (ductility): ductility
+Line 6272 (properties): properties.
+Line 6277: === PAGE 30 ===
+Line 6391 (properties): properties
+Line 6507: === PAGE 31 ===
+Line 6517 (corrosion): .  ○  Corrosion  Vulnerability:  High  susceptibility  to  rusting;  requires  protective  surface
+Line 6566 (ductility): ductility
+Line 6673 (corrosion): corrosion
+Line 6710: === PAGE 32 ===
+Line 6794 (mechanical): Slide  8:  Mechanical  Properties:  Elasticity  &  Ductility
+Line 6795 (ductility): ●  Slide  Title:  Structural  Behaviors:  Elasticity,  Yielding,  and  Ductility  ●  Bullet  Points:
+Line 6815 (ductility): ○  Ductility:  High  plastic  elongation  (often  exceeding  ),  which  is  critical  for  seismic  energy  dissipation
+Line 6891 (ductility): ductility
+Line 6929 (fatigue): .  ○  Fatigue  Failure:  Cracks  propagating  under  cyclic  loading  below  static  yield  limits;
+Line 6931: === PAGE 33 ===
+Line 6966 (toughness): .  ●  Speaker  Notes: Structural  steel  must  resist  dynamic  and  environmental  forces.  Impact  toughness
+Line 6987 (fatigue): Fatigue
+Line 7021 (fire): fire
+Line 7025 (properties): Slide  10:  Thermal  Properties  &  Fire  Performance
+Line 7026 (density): ●  Slide  Title:  Density,  Thermal  Expansion,  and  Structural  Fire  Response  ●  Bullet  Points:
+Line 7027 (density): ○  Density:  Structural  steel  density  is  approximately
+Line 7029 (thermal): .  ○  Thermal  Conductivity:  High  thermal  conductivity  requires  thermal  breaks  in  structural
+Line 7036 (thermal): thermal
+Line 7040 (thermal): ○  Thermal  Expansion:  CTE  is  ;  requires  expansion  joints  in  long-span  structures
+Line 7043 (mechanical): ○  Fire  Degradation:  Mechanical  strength  degrades  above  ;  steel  loses
+Line 7084 (mechanical): mechanical
+Line 7086 (properties): properties
+Line 7122 (fire): fire
+Line 7126 (properties): Slide  11:  Chemical  Properties  &  Galvanization
+Line 7148 (thermal): ○  Thermal  Emissivity  Benefit:  Galvanizing  reduces  surface  emissivity  ( )  from
+Line 7150: === PAGE 34 ===
+Line 7151 (fire): to   below  ,  slowing  heat  absorption  in  a  fire
+Line 7153 (fire): .  ○  Passive  Fire  Resistance:  Galvanized  structures  can  achieve  a  30-minute  fire  resistance
+Line 7154 (fire): rating  ( )  without  additional  fireproofing
+Line 7196 (corrosion): corrosion
+Line 7214 (fire): fire
+Line 7244 (fire): fire.
+Line 7246 (applications): Slide  12:  Architectural  Applications:  Large-Span  &  Supertall
+Line 7302 (properties): ●  Speaker  Notes: The  structural  properties  of  steel  enable  high-rise  and  large-span  typologies.  In
+Line 7355 (applications): Slide  13:  Infrastructure  Applications
+Line 7413: === PAGE 35 ===
+Line 7485 (mechanical): .  ○  Adaptability:  Steel  frames  can  be  modified  to  accommodate  mechanical  equipment  and
+Line 7625: === PAGE 36 ===
+Line 7895: === PAGE 37 ===
+Line 7899 (thermal): ○  Facade  Brackets:  Slotted  brackets  bolted  to  structural  slab  edges  allow  for  thermal
+Line 7907 (thermal): .  ○  Thermal  Separation:  Detailed  thermal  breaks  prevent  heat  transfer  through  the
+Line 7928 (thermal): thermal
+Line 7942 (thermal): thermal
+Line 7974 (thermal): thermal
+Line 8100: === PAGE 38 ===
+Line 8187 (ductility): ductility
+Line 8306: === PAGE 39 ===
+Line 8586: === PAGE 40 ===
+Line 8624 (applications): APPLICATIONS,
+Line 8626: === PAGE 41 ===
+Line 8634: === PAGE 42 ===
+Line 8642: === PAGE 43 ===

@@ -1,0 +1,364 @@
+
+--- PAGE 1 ---:
+  Architectural  and  Structural  Engineering
+  Components,
+  Understanding  Steel  History  of  Steel  in  Architecture
+  ●  Recommended  Diagram:  An  architectural  timeline  illustration  depicting  the  material
+  Evolution  from  Iron  to  Modern  Structural  Steel
+
+--- PAGE 2 ---:
+  ●  Recommended  Diagram:  A  metallurgical  chart  plotting  carbon  weight  percentage
+  Manufacturing  Process
+  1.  Ironmaking  (Reduction):  In  the  blast  furnace  (BF)  route,  iron  ore  ( ),  coke  (coal-derived  carbon),  and  limestone  are  heated
+  .  2.  Steelmaking  (Refining  and  Decarburization):  The  molten  pig  iron  is  transferred  to  a
+  Why  Steel  Became  an  Important  Construction  Material
+  versatility:
+  ●  Exceptional  Strength-to-Weight  Ratio:  Steel  allows  for  lighter  structures  that  carry
+
+--- PAGE 3 ---:
+  ●  Ductility  and  Seismic  Energy  Dissipation:  Steel  can  undergo  significant  plastic
+  .  ●  Prefabrication  and  Speed  of  Erection:  Components  can  be  fabricated  in  controlled
+  Steel  Production  Around  the  World
+  .  The  geographic  distribution  of  steel  production  and  the  balance  between  manufacturing  processes  varies  by  region:
+  ●  China:  The  world's  largest  producer,  accounting  for  over   of  global  crude  steel  output
+  ●  United  States:  A  pioneer  in  electric  steelmaking,  producing  over   of  its  steel  using  the  Electric  Arc  Furnace  (EAF)  route,  utilizing  the  country's  scrap  metal  resources
+
+--- PAGE 4 ---:
+  Sustainability  and  Recyclability  of  Steel
+  Steel  is  a  highly  circular  material  with  a   recycling  capability  without  loss  of  structural  or  metallurgical  properties
+  ●  Energy  Demand:  EAF  steel  production  consumes  approximately   less  energy  than  the  primary  extraction  and  reduction  of  iron  ore
+  Types  of  Steel
+  Carbon  Steel
+  ●  Chemical  Composition:  Primarily  iron  and  carbon  (  by  weight)
+  ●  Mechanical  Properties  &  Strength:  Yield  strength  ranges  from   to  over
+  ●  Ductility:  High  in  low-carbon  variants  (elongation  )  but  decreases  as  carbon  content  increases
+
+--- PAGE 5 ---:
+  ●  Weldability:  Excellent  for  low-carbon  variants  but  requires  preheating  and  post-weld  heat
+  .  ●  Typical  Applications:  Structural  columns,  hot-rolled  profiles,  base  plates,  and  gusset
+  Mild  Steel  (Low-Carbon  Steel)
+  ●  Chemical  Composition:  Carbon  content  of  ,  with  minor  amounts  of  manganese  and  silicon
+  ●  Mechanical  Properties  &  Strength:  Yield  strength  of   and  tensile
+  ●  Ductility:  Highly  ductile  (elongation  exceeding  )
+  .  ●  Cost:  Low.  ●  Typical  Applications:  General  structural  shapes  (angles,  channels),  plate  work,  and
+  High-Strength  Low-Alloy  Steel  (HSLA)
+  ●  Chemical  Composition:  Low  carbon  ( )  combined  with
+  ●  Mechanical  Properties  &  Strength:  Yield  strength  of   and  tensile
+  ●  Ductility:  Good  ductility  (elongation  )  preserved  through  grain  refinement
+
+--- PAGE 6 ---:
+  ●  Weldability:  Good.  Low  carbon  content  keeps  the  carbon  equivalent  low,  allowing  field
+  ●  Cost:  Moderate.  Approximately   more  expensive  than  mild  steel
+  .  ●  Typical  Applications:  Heavy  structural  columns,  long-span  bridge  girders,  transmission
+  Stainless  Steel
+  ●  Chemical  Composition:  Chromium  content  of  at  least  ,  combined  with  nickel  (
+  ●  Mechanical  Properties  &  Strength:  Yield  strength  of   (up  to
+  ●  Ductility:  High,  especially  in  austenitic  grades  (elongation  up  to  )
+  ●  Corrosion  Resistance:  High.  Self-passivating  chromium  oxide  ( )  surface  layer  prevents  environmental  corrosion
+  .  ●  Typical  Applications:  Facade  brackets,  exposed  structural  elements  in  marine
+  Weathering  Steel  (Corten)
+  ●  Chemical  Composition:  Low-carbon  base  alloyed  with  copper  ( ),  phosphorus  ( ),
+  ●  Mechanical  Properties  &  Strength:  Yield  strength  of   and  tensile
+  ●  Ductility:  Moderate  (elongation  )
+
+--- PAGE 7 ---:
+  ●  Corrosion  Resistance:  High  in  outdoor  environments.  Forms  a  dense,  protective
+  .  ●  Typical  Applications:  Exposed  structural  frames,  pedestrian  bridges,  exterior  sculptural
+  Tool  Steel
+  ●  Chemical  Composition:  High  carbon  ( )  alloyed  with  tungsten  ( ),
+  .  ●  Typical  Applications:  Cutting  dies,  drill  bits,  structural  fasteners,  and  punch  blades  used
+  Reinforcement  Steel  (Rebar)
+  ●  Chemical  Composition:  Carbon  steel  alloy  with  carbon  around  ,  containing  manganese  and  silicon
+  ●  Corrosion  Resistance:  Low.  Relies  on  the  alkaline  environment  of  concrete  (pH  12-13)
+
+--- PAGE 8 ---:
+  ●  Weldability:  Moderate  to  poor.  Requires  carbon-equivalent  control  (ASTM  A706)  if
+  ●  Cost:  Low  to  moderate.  ●  Typical  Applications:  Concrete  slab  reinforcement,  cast-in-place  concrete  beams,
+  ●  Advantages:  Forms  a  strong  composite  bond  with  concrete,  matching  its  coefficient  of
+  ●  Disadvantages:  Unprotected  rebar  can  rust,  leading  to  concrete  spalling  and  structural
+  Structural  Steel  Grades
+  ●  ASTM  A992:  Standardized  specifically  for  wide-flange  ( -shape)  beams  and  columns
+  ●  ASTM  A572  Grade  50:  An  HSLA  steel  providing  a   yield  strength,  allowing  structural  engineers  to  use  lighter  profiles  for  identical  load  states  compared  to  A36
+  ●  ASTM  A588:  A  weathering  steel  grade  providing   yield  strength  coupled  with  atmospheric  corrosion  resistance
+  Steel  Type  /  Grade
+
+--- PAGE 9 ---:
+  A36  Carbon  Steel  [cite:  20,  21,  27]
+  A992  Structural  Steel  [cite:  20,  21]
+  A588  Weathering  Steel  [cite:  21]
+
+--- PAGE 10 ---:
+  Duplex  Stainless  Steel  [cite:  5]
+  Properties  of  Steel  Mechanical  Properties
+  The  Shear  Modulus  ( )  is  calculated  as:
+
+--- PAGE 11 ---:
+
+--- PAGE 12 ---:
+  governed  by  the  Coefficient  of  Linear  Thermal  Expansion  ( ),  which  is  approximately:
+  Thermal  Conductivity  Steel  is  a  highly  efficient  thermal  conductor,  with  a  thermal  conductivity  of  approximately
+  Steel  exhibits  moderate  electrical  conductivity,  which  is  slightly  reduced  by  galvanizing
+  ●  Modulus  of  Elasticity  Degradation:  The  modulus  of  elasticity  begins  to  decline  above
+  ●  Critical  Structural  Failure  Limit:  At  ,  structural  steel  loses  approximately   of  its  original  yield  strength
+
+--- PAGE 13 ---:
+  advantages:
+  ●  Thermal  Emissivity  Reduction:  At  temperatures  below  ,  hot-dip  galvanized
+
+--- PAGE 14 ---:
+  Applications  of  Steel
+  ●  Structural  Preference:  High  strength  allows  for  minimal  column  sections  and  long  spans,
+  ●  Real-World  Example:  The  Case  Study  House  program  (e.g.,  Case  Study  House  No.  22
+
+--- PAGE 15 ---:
+  .  Steel  is  preferred  because  components  can  be
+
+--- PAGE 16 ---:
+  .  Steel  portal  frames  are  braced  longitudinally  to  transfer
+  ●  Real-World  Example:  The  Tesla  Gigafactory  in  Nevada,  featuring  a  modular  structural
+
+--- PAGE 17 ---:
+  ●  Real-World  Example:  The  Eden  Project  biomes  in  Cornwall,  UK,  designed  by  Grimshaw
+  ●  Recommended  Diagram:  A  matrix  graphic  showing  structural  span  limits  and  relative
+  Usage  of  Steel  in  Building  Components  Foundations
+  ●  Purpose:  Transfers  concentrated  columns  and  frame  loads  to  bearing  soil  strata
+  .  Steel  anchor
+  .  ●  Architectural  Considerations:  Requires  protective  concrete  encasement  or  sacrificial
+  ●  Purpose:  Resists  axial  compressive  and  lateral  bending  forces  in  the  building  frame
+  ●  Construction  Method:  Fabricated  using  hot-rolled  wide-flange  profiles  ( -shapes)  or  Hollow  Structural  Sections  (HSS)
+  .  ●  Architectural  Considerations:  Columns  can  be  left  exposed  as  architectural  features,
+
+--- PAGE 18 ---:
+  ●  Purpose:  Transfers  transverse  floor  and  roof  gravity  loads  to  structural  columns
+  ●  Construction  Method:  Wide-flange  beams  ( -sections)  or  cellular  beams  with  circular  web  openings  are  hot-rolled  and  fabricated  to  specified  lengths
+  .  ●  Advantages:  High  flexural  stiffness  with  low  structural  depths.  ●  Architectural  Considerations:  Cellular  openings  facilitate  mechanical  duct  routing  within
+  ●  Purpose:  Provides  a  horizontal  deck  surface  to  carry  design  floor  live  loads.  ●  Construction  Method:  Cold-formed  corrugated  steel  sheets  span  between  secondary
+  ●  Advantages:  Lightweight,  dry  construction  that  installs  quickly  and  serves  as  a  safe
+  .  ●  Architectural  Considerations:  Requires  acoustic  underlays  to  control  impact  sound
+  ●  Purpose:  Formulates  a  composite  structural  slab  where  concrete  and  steel  act  together
+  ●  Architectural  Considerations:  Requires  careful  detailing  to  control  concrete  shrinkage
+  ●  Purpose:  Encloses  and  protects  the  building  from  gravity,  wind,  and  snow  loads
+  .  ●  Architectural  Considerations:  Roof  slopes  and  profiles  can  be  customized  to  optimize
+
+--- PAGE 19 ---:
+  ●  Purpose:  Provides  a  structural  substrate  for  weather-proofing  membranes  and  insulation.  ●  Construction  Method:  Corrugated  steel  sheets  are  laid  perpendicular  to  purlins  and
+  ●  Connection  Details:  Fastened  using  self-drilling  screws  or  puddle  welds.  ●  Advantages:  High  strength-to-weight  ratio  that  installs  quickly  and  resists  diaphragm
+  ●  Architectural  Considerations:  Uninsulated  decks  require  thermal  barrier  assemblies  to
+  Steel  Trusses
+  ●  Purpose:  Spans  long  distances  by  resolving  bending  forces  into  axial  tension  and
+  .  ●  Architectural  Considerations:  The  open  structural  depth  allows  for  integrated  building
+  ●  Purpose:  Spans  in  multiple  directions  using  a  three-dimensional  geometric  truss
+  .  ●  Architectural  Considerations:  Allows  for  complex  architectural  shapes,  including
+  ●  Purpose:  Encloses  large,  low-rise  volumes  without  internal  column  obstructions
+  .  ●  Architectural  Considerations:  Haunches  restrict  headroom  at  eaves;  requires  careful
+  ●  Purpose:  Provides  vertical  egress  routes  through  building  levels.
+
+--- PAGE 20 ---:
+  ●  Construction  Method:  Assembled  from  folded  plate  steel  stringers,  risers,  and  treads.  ●  Connection  Details:  Bolted  to  floor  framing  with  field  welds  for  seamless  finishes.  ●  Advantages:  Highly  durable,  fire-safe,  and  easily  fabricated  to  complex  shapes.  ●  Architectural  Considerations:  Can  be  designed  as  floating,  helical,  or  suspended
+  ●  Purpose:  Encases  and  guides  high-speed  passenger  elevator  assemblies.  ●  Construction  Method:  Vertical  steel  frame  towers  are  braced  to  the  main  building
+  ●  Connection  Details:  Field-bolted  splices  to  column  lines  with  integrated  guide  rail
+  ●  Advantages:  Rapid  construction  to  tight  vertical  tolerances  compared  to  cast  concrete
+  ●  Architectural  Considerations:  Requires  precise  structural  leveling  and  acoustic  isolation
+  ●  Purpose:  Creates  external  cantilevered  amenity  spaces.  ●  Construction  Method:  Cantilevered  steel  framing  sections  project  out  from  internal  floor
+  ●  Connection  Details:  Moment-resisting  joints  utilizing  high-strength  structural  bolts.  ●  Advantages:  Lightweight  cantilevers  reduce  structural  loading  on  perimeter  columns.  ●  Architectural  Considerations:  Requires  continuous  thermal  breaks  to  prevent  interior
+  ●  Purpose:  Encloses  building  envelopes  in  glass  while  resisting  wind  loads.  ●  Construction  Method:  Multi-story  structural  steel  frames  carry  vertical  glass  curtain
+  ●  Connection  Details:  Slotted  perimeter  connection  brackets  allow  for  structural  movement
+  ●  Advantages:  High  strength  allows  for  minimal  structural  framing  profiles,  maximizing
+  ●  Architectural  Considerations:  Requires  careful  coordination  of  structural  deflections  to
+  ●  Purpose:  Expresses  the  building's  aesthetic  character  and  material  finish.  ●  Construction  Method:  Lightweight  secondary  steel  frames  support  cladding  panels  or
+  ●  Connection  Details:  Adjustable  face-mount  brackets  are  bolted  to  the  building's
+  ●  Advantages:  Highly  adaptable;  supports  heavy  stone,  composite  panels,  or  decorative
+
+--- PAGE 21 ---:
+  .  ●  Architectural  Considerations:  Requires  robust  corrosion  protection  (such  as  hot-dip
+  ●  Purpose:  Provides  weather  protection  at  building  entrance  areas.  ●  Construction  Method:  Cantilevered  or  suspended  steel  structures  project  over
+  ●  Connection  Details:  Pin-connected  tension  rods  anchor  back  to  the  main  building
+  ●  Advantages:  Creates  light,  expressive  architectural  structures  with  minimal  support
+  .  ●  Architectural  Considerations:  Snow  drift  accumulations  and  wind  uplift  forces  require
+  ●  Purpose:  Joins  structural  steel  members  to  transfer  design  forces
+  .  ●  Architectural  Considerations:  Exposed  connections  require  clean  layout  detailing  for
+  ●  Purpose:  Resists  lateral  wind  and  seismic  forces
+  .  ●  Architectural  Considerations:  Diagonal  cross  patterns  can  interfere  with  window
+  ●  Purpose:  Provides  pedestrian  safety  along  stairs,  balconies,  and  ramps.  ●  Construction  Method:  Fabricated  from  welded  steel  tubing  or  solid  flat  bar  sections.  ●  Connection  Details:  Standard  floor-mount  base  plates  are  anchored  with  concrete  bolts
+  ●  Advantages:  Durable,  highly  impact-resistant  safety  barriers  that  meet  code  force
+  ●  Architectural  Considerations:  Can  be  customized  with  brushed,  polished,  painted,  or
+
+--- PAGE 22 ---:
+  ●  Purpose:  Details  interior  layouts,  partitions,  and  structural  mezzanines.  ●  Construction  Method:  Light-gauge  steel  studs,  metal  mesh,  or  exposed  architectural
+  ●  Connection  Details:  Screwed  or  bolted  to  floor  slabs  and  primary  structural  columns.  ●  Advantages:  Non-combustible,  dimensionally  stable  framing  that  will  not  warp  or  decay
+  ●  Architectural  Considerations:  Can  be  left  exposed  to  create  industrial  or  contemporary
+  ●  Recommended  Diagram:  A  multi-panel  connection  catalog  illustrating  structural
+  Steel  Trusses  Mechanics  of  a  Steel  Truss
+  .  Trusses  operate  on  the  principle  of  axial  force
+  resolution:
+  .  Members  of  a  Truss  ●  Top  Chord:  The  uppermost  boundary  members  of  the  truss,  which  primarily  resist
+
+--- PAGE 23 ---:
+  ●  Compression  Members:  Experience  forces  that  push  the  material  together.  They  are
+  Classical  Steel  Truss  Typologies  Pratt  Truss  (N-Configuration)  ●  Diagram  Description:  Features  sloped  top  chords  and  horizontal  bottom  chords.
+  ●  Span  Range:   (standard  roof  framing)  up  to   (heavy  structural  applications)
+  .  ●  Best  Applications:  Gravity-load-dominated  roofs,  industrial  warehouses,  factories,  and
+  .  Howe  Truss  ●  Diagram  Description:  The  geometric  reverse  of  the  Pratt  truss.  Features  vertical  web
+  ●  Span  Range:
+  .  ●  Best  Applications:  Uplift-critical  roof  systems,  heavy  industrial  manufacturing  facilities,
+  .  Warren  Truss  ●  Diagram  Description:  Features  a  continuous  series  of  alternating  diagonal  web  members
+
+--- PAGE 24 ---:
+  ●  Span  Range:
+  .  ●  Best  Applications:  Multi-story  office  floors,  horizontal  crane  gantry  girders,  modular
+  .  Fink  Truss  ●  Diagram  Description:  A  symmetrical  pitched  roof  truss  featuring  diagonal  web  members
+  ●  Span  Range:
+  .  ●  Best  Applications:  Steep  pitched  residential  roofs,  light  commercial  framing,  and
+  .  King  Post  Truss  ●  Diagram  Description:  The  simplest  classical  truss  configuration.  Composed  of  two
+  ●  Span  Range:
+  .  ●  Best  Applications:  Short-span  residential  roofs,  decorative  timber-steel  hybrid  structures,
+  .  Queen  Post  Truss  ●  Diagram  Description:  An  extension  of  the  King  Post  truss.  Features  a  horizontal  bottom
+
+--- PAGE 25 ---:
+  ●  Span  Range:
+  .  ●  Best  Applications:  Medium-span  residential  roof  framing,  barns,  small  commercial
+  .  Bowstring  Truss  ●  Diagram  Description:  Features  a  curved,  parabolic  or  semi-circular  top  chord  and  a
+  ●  Disadvantages:  Roll-curving  structural  profiles  for  the  top  chord  increases  fabrication
+  ●  Span  Range:   (can  exceed   in  specialized  structures)
+  .  ●  Best  Applications:  Aircraft  hangars,  sports  arenas,  historic  industrial  warehouses,  and
+  .  North  Light  Truss  (Sawtooth  Truss)  ●  Diagram  Description:  An  asymmetrical  pitched  roof  truss  where  one  side  features  a
+  ●  Span  Range:
+  .  ●  Best  Applications:  Industrial  workshops,  manufacturing  facilities,  art  studios,  and  textile
+  .  Scissors  Truss
+
+--- PAGE 26 ---:
+  ●  Diagram  Description:  Features  a  sloped  top  chord  and  an  upward-sloping,  scissor-like
+  ●  Span  Range:
+  .  ●  Best  Applications:  Church  vaults,  school  auditoriums,  residential  great  rooms,  and
+  .  K-Truss  ●  Diagram  Description:  Features  vertical  web  members  and  diagonal  members  that  meet
+  ●  Advantages:  Dividing  the  web  members  into  a  " "  geometry  reduces  the  unsupported  length  of  the  vertical  compression  members
+  ●  Span  Range:   (primarily  used  in  heavy-duty  structural  applications).  ●  Best  Applications:  Deep  structural  trusses,  heavy  railway  bridges,  and  high-load  lateral
+  .  Space  Truss  (Three-Dimensional  Truss)  ●  Diagram  Description:  A  three-dimensional  structural  network  composed  of  diagonal  and
+  ●  Span  Range:
+  .  ●  Best  Applications:  Airport  terminal  roofs,  sports  arenas,  exhibition  pavilions,  airplane
+
+--- PAGE 27 ---:
+  ●  Recommended  Diagram:  A  multi-panel  structural  catalog  illustrating  the  line-geometry
+  Latest  Innovations  High-Performance  Steel  (HPS)
+  High-Performance  Steel  represents  a  major  advancement  in  metallurgy,  offering  an  optimized
+  Weathering  Steel  (Corten)  and  Atmospheric  Protection
+  Modern  composite  design  has  moved  beyond  simple  concrete-on-metal  decks.  Innovations
+  Prefabricated  Steel  Buildings  and  Industrialized  Construction
+  Modular  Steel  Construction
+
+--- PAGE 28 ---:
+  3D  Printed  Steel  Components
+  Manufacturing
+  advantages:
+  ●  Topology  Optimization:  Material  can  be  deposited  precisely  along  structural  force  paths,
+  Building  Information  Modeling  (BIM)  in  Steel  Construction
+  Manufacturing
+
+--- PAGE 29 ---:
+  ●  Slide  Title:  Modern  Structural  Steel:  Metallurgy,  Properties,  and  Digital  Fabrication
+  ●  Bullet  Points:  ○  Structural  steel  as  a  driver  of  high-rise  and  long-span  architectural  design.  ○  Comprehensive  physical,  mechanical,  and  chemical  material  properties.  ○  Detailed  analysis  of  structural  profiles,  building  components,  and  truss  typologies.  ○  Latest  industry  innovations:  3D  printed  steel,  digital  fabrication,  and  circular  steelmaking.  ●  Recommended  Diagram/Image:  High-resolution  architectural  photograph  showing  a
+  ●  Speaker  Notes: This  presentation  provides  a  comprehensive  analysis  of  structural  steel,  detailing  its
+  Slide  2:  Historical  Material  Evolution
+  ●  Slide  Title:  From  Cast  Iron  to  Modern  Isotropic  Structural  Steel  ●  Bullet  Points:
+  ○  Modern  Structural  Steel:  Optimized  carbon  ( )  and  micro-alloys,  producing  a  strong,  highly  isotropic  material
+  ●  Speaker  Notes: Understanding  structural  steel  requires  analyzing  its  historical  context.  The  transition  from
+  ●  Slide  Title:  Primary  Steelmaking:  The  BF-BOF  and  DRI-EAF  Routes
+
+--- PAGE 30 ---:
+  ●  Bullet  Points:  ○  Blast  Furnace–Basic  Oxygen  Furnace  (BF-BOF):  Extractive  process  reducing  iron  ore
+  .  ●  Speaker  Notes: Steel  is  produced  via  two  primary  pathways.  The  traditional  BF-BOF  route  reduces  virgin
+  ●  Slide  Title:  Circularity,  Energy  Efficiency,  and  Recyclability  ●  Bullet  Points:  ○  100%  Recyclable:  Steel  can  be  continuously  recycled  without  losing  its  mechanical
+  ●  Speaker  Notes: Steel  is  highly  circular,  with  a  100%  recycling  capability.  EAF  facilities  operate  as  efficient
+  Slide  5:  Carbon  &  Mild  Steels
+  ●  Slide  Title:  Carbon  Steels:  Hardness,  Ductility,  and  Workability  ●  Bullet  Points:  ○  Alloy  Classification:  Primary  alloys  are  iron  and  carbon,  with  carbon  content  classifying
+
+--- PAGE 31 ---:
+  ○  Mild  Steel:  Low-carbon  ( ),  ductile  (elongation  ),  and  easily  welded
+  ●  Slide  Title:  HSLA,  Stainless,  and  Weathering  Steels  ●  Bullet  Points:  ○  HSLA  Steel:  Low  carbon  micro-alloyed  with  Nb,  V,  and  Ti,  achieving  yields  up  to
+  ○  Stainless  Steel:  Minimum   chromium;  forms  a  self-passivating  oxide  layer  that  prevents  environmental  corrosion
+  .  ○  Weathering  Steel:  Alloyed  with  copper,  chromium,  and  nickel  to  form  a  protective  rust
+  ●  Speaker  Notes: This  slide  introduces  specialized  high-performance  steel  alloys.  HSLA  steel  uses
+  Slide  7:  Structural  Steel  Grades
+  ●  Slide  Title:  Standard  Structural  Steel  Grades:  Selection  Matrix  ●  Bullet  Points:
+
+--- PAGE 32 ---:
+  ●  Slide  Title:  Structural  Behaviors:  Elasticity,  Yielding,  and  Ductility  ●  Bullet  Points:
+  ●  Slide  Title:  Toughness,  Fatigue,  and  High-Temperature  Creep  ●  Bullet  Points:  ○  Impact  Toughness:  The  ability  to  absorb  kinetic  energy  and  resist  cracking  under
+
+--- PAGE 33 ---:
+  ●  Slide  Title:  Density,  Thermal  Expansion,  and  Structural  Fire  Response  ●  Bullet  Points:
+  ●  Slide  Title:  Corrosion,  Oxidation,  and  Galvanized  Surface  Protection  ●  Bullet  Points:  ○  Corrosion  Mechanism:  Electrochemical  reaction  of  iron  with  oxygen  and  moisture
+
+--- PAGE 34 ---:
+  Slide  12:  Architectural  Applications:  Large-Span  &  Supertall
+  ●  Slide  Title:  Skyscrapers,  Sports  Arenas,  and  Exhibition  Pavilions  ●  Bullet  Points:  ○  Skyscrapers:  High  strength-to-weight  ratios  minimize  column  footprints,  while  ductile
+  ●  Speaker  Notes: The  structural  properties  of  steel  enable  high-rise  and  large-span  typologies.  In
+  Slide  13:  Infrastructure  Applications
+  ●  Slide  Title:  Long-Span  Bridges,  Airports,  and  Railway  Terminals  ●  Bullet  Points:  ○  Bridges:  Welded  plate  girders  and  high-strength  tension  cables  span  long  distances  and
+
+--- PAGE 35 ---:
+  ●  Speaker  Notes: Structural  steel  is  widely  used  in  transportation  infrastructure.  The  high  tensile  strength  of
+  ●  Slide  Title:  Industrial  Architecture:  Factories,  Warehouses,  and  Logistics  Hubs  ●  Bullet  Points:  ○  Portal  Frames:  Pitched  rafters  and  columns  with  rigid  knee  joints  provide  open,
+  .  ○  Adaptability:  Steel  frames  can  be  modified  to  accommodate  mechanical  equipment  and
+  ●  Recommended  Diagram/Image:  Cutaway  3D  diagram  of  an  industrial  warehouse,
+  Slide  15:  Core  Building  Components:  Columns  &  Beams
+  ●  Slide  Title:  Columns,  Beams,  Splices,  and  Base  Connections  ●  Bullet  Points:  ○  Base  Plates:  Milled  steel  plates  distribute  concentrated  column  loads  to  concrete
+  .  ●  Speaker  Notes:
+
+--- PAGE 36 ---:
+  ●  Slide  Title:  Composite  Concrete-on-Steel  Deck  Flooring  Systems  ●  Bullet  Points:  ○  Steel  Decking:  Cold-formed  galvanized  corrugated  decking  acts  as  a  safe  working
+  ●  Recommended  Diagram/Image:  3D  perspective  section  detailing  a  composite  slab,
+  ●  Slide  Title:  Long-Span  Roof  Structures,  Space  Frames,  and  Portal  Frames  ●  Bullet  Points:  ○  Portal  Frames:  Rigid  joints  transfer  wind  and  gravity  loads  without  requiring  internal
+  .  ○  Weight  Minimization:  Truss  design  minimizes  dead  load,  reducing  requirements  for
+  ●  Recommended  Diagram/Image:  Technical  detail  showing  a  space  frame's  spherical
+
+--- PAGE 37 ---:
+  ●  Slide  Title:  Engineering  the  Building  Envelope:  Façades  and  Canopies  ●  Bullet  Points:  ○  Curtain  Wall  Support:  Slim  steel  mullions  carry  heavy  glazed  facades  and  resist  wind
+  ●  Recommended  Diagram/Image:  Detail  drawing  showing  a  glass  curtain  wall  bracket
+  ●  Speaker  Notes: Steel  plays  an  important  role  in  engineering  the  building  envelope.  Slim  steel  mullions
+  ●  Slide  Title:  Pinned  vs.  Rigid  Moment  Connections  in  Steel  Frames  ●  Bullet  Points:  ○  Nominally  Pinned  (Shear):  Transfers  vertical  shear  loads  while  permitting  slight
+  .  ●  Speaker  Notes: Steel  frame  joints  are  classified  based  on  their  structural  stiffness.  Nominally  pinned
+  ●  Slide  Title:  Bracing  Configurations:  Resisting  Lateral  Wind  and  Seismic  Forces  ●  Bullet  Points:  ○  Lateral  Resistance:  Bracing  systems  transfer  wind  and  seismic  forces  safely  to  the
+
+--- PAGE 38 ---:
+  Slide  21:  Truss  Mechanics  &  Axial  Forces
+  ●  Slide  Title:  Triangulated  Frameworks  and  Axial  Force  Mechanics  ●  Bullet  Points:  ○  Structural  Truss  Action:  Triangular  configurations  resolve  bending  moments  into  direct
+  .  ●  Speaker  Notes: Trusses  are  based  on  structural  triangulation.  By  arranging  members  in  closed  triangles,
+  Slide  22:  Truss  Typologies:  Pratt,  Howe,  Warren,  &  Fink
+  ●  Slide  Title:  Classical  Truss  Configurations  and  Structural  Efficiency  ●  Bullet  Points:  ○  Pratt  Truss:  Vertical  compression  struts  with  tension-only  diagonals;  highly  efficient
+  .  ○  Howe  Truss:  Diagonals  slope  outward,  acting  in  compression  to  resist  severe  wind  uplift
+  .  ○  Warren  Truss:  Alternating  diagonal  members  form  equilateral  triangles,  simplifying
+  .  ○  Fink  Truss:  Subdivided  panels  reduce  the  unbraced  length  of  members,  saving  structural
+
+--- PAGE 39 ---:
+  Slide  23:  Specialized  Truss  Typologies
+  ●  Slide  Title:  King  Post,  Queen  Post,  Scissors,  and  Bowstring  Trusses  ●  Bullet  Points:  ○  King  Post:  Single  vertical  post;  simple  and  economical  for  short  spans
+  .  ○  Scissors  Truss:  Sloping  bottom  chords  create  a  vaulted  interior  ceiling
+  .  ○  Bowstring  Truss:  Curved  top  chord  reduces  web  forces,  optimized  for  uniform  loads
+  Slide  24:  Digital  &  Fabrication  Innovations
+  ●  Slide  Title:  Digital  Fabrication,  BIM,  and  3D  Printed  Structural  Steel  ●  Bullet  Points:  ○  BIM  Modeling:  Detailed  3D  digital  twins  prevent  on-site  clashes  and  optimize  structural
+  Manufacturing
+  Manufacturing
+
+--- PAGE 40 ---:
+  1.  Introduction:  The  Strategic  Importance  of  Furnace  Selection  in  Modern
+  Steelmaking
+  https://www.steel-technology.com/articles/the-strategic-importance-of-furnace-selection 2.  Raw  materials  -  worldsteel.org,  https://worldsteel.org/about-steel/raw-materials/ 3.  EAF  steel:  Beyond  the  blast  furnace  -  McKinsey,  https://www.mckinsey.com/mgi/our-research/eaf-steel-beyond-the-blast-furnace 4.  How  to  Make  Steel:  Blast  Furnace  vs.  Electric  Arc  Furnace  -  Nucor,  https://nucor.com/article/how-to-make-steel-blast-furnace-vs-electric-arc-furnace/ 5.  Steel  material  properties  -  SteelConstruction.info,  https://www.steelconstruction.info/Steel_material_properties 6.  EAF  vs  Blast  Furnace  -  Steel  Dynamics,  https://www.steeldynamics.com/eafvsblastfurnace/ 7.  Structural  Steel  Grades,  List  of  Different  Grades  of  Steel  Used  in  Construction  -  Aesteiron  Steels  LLP,  https://www.aesteiron.com/blog/structural-steel-grades/ 8.  How  to  Choose  Steel  Structure  Beam  Column  Connection,  https://www.ibeehivesteelstructures.com/blog/steel-structure-beam-column-connection/ 9.  Types  of  Steel  Structures  in  Construction:  Frames,  Truss  &  Space  Frame,  https://www.moldtekengineering.com/blog/types-of-steel-structures-in-construction/ 10.  Comprehensive  Guide:  What  Type  of  Steel  Is  Used  in  the  Automotive  Industry?,  https://www.amardeepsteel.com/blog/steel-types-automotive-industry.html 11.  Understanding  Steel  Truss  Types  and  Their  Applications:  Complete  Guide  for
+  Manufacturing
+  APPLICATIONS,
+  https://sheetmetalindustries.com/steel-trusses-structure-definitions-properties-and-applications/ 13.  BIM-Based  Digital  Fabrication  Project  -  MaRS  BIM  Solutions,  https://www.marsbim.com/services/bim/bim-based-digital-fabrication/ 14.  2026  World  Steel  in  Figures,  https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf 15.  World  Steel  in  Figures  2025  -  worldsteel.org,  https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2025/ 16.  World  Steel  Association,  https://worldsteel.org/ 17.  World  Steel  in  Figures  2026  -  worldsteel.org,  https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/ 18.  Final  Annual  Report  2025-26  (English  Version).pdf  -  Ministry  of  Steel,
+
+--- PAGE 41 ---:
+  https://steel.gov.in/sites/default/files/2026-04/Final%20Annual%20Report%202025-26%20%28English%20Version%29.pdf 19.  Electric  Arc  vs  Blast  Furnaces  for  Green  Steel  Tech  -  Global  Ardour  Recycling,  https://globalardour.co.uk/electric-arc-furnaces-vs-blast-furnaces-the-future-of-green-steel-production/ 20.  Structural  Steel  Grades  Explained:  A36  vs  A572  vs  A992  |  MetalsDelivered.com,  https://metalsdelivered.com/blogs/metal-resources-guides/the-contractors-guide-to-structural-steel-grades-a36-a572-a992-more 21.  Structural  Steel  Grades  Explained  -  Bushwick  Metals,  https://www.bushwickmetals.com/structural-steel-grades-explained/ 22.  Understanding  Steel  Types  and  Grades  |  Xometry,  https://www.xometry.com/resources/materials/steel-types-grades/ 23.  Carbon  Steel  vs  Stainless  Steel  -  Markforged,  https://markforged.com/resources/blog/carbon-steel-vs-stainless-steel 24.  Mechanical,  Physical  and  Chemical  Properties  of  Galvanized  Steel  -  Wanzhi
+  https://wanzhigalvanized.com/mechanical-physical-and-chemical-properties-of-galvanized-steel/ 25.  Yield  Strength  of  Steel:  Carbon,  HSLA,  Stainless  &  Tool  -  Rapid-Protos,  https://www.rapid-protos.com/yield-strength-of-steel/ 26.  Steel  Grades  Comparison  Chart:  Carbon,  Alloy  &  Tool  Steels  -  AIMS  Industrial
+  https://aimsindustrial.com.au/blogs/product-guides/steel-grades-comparison 27.  A36  Grade  Structural  Steel  -  Metals  USA,  https://www.metalsusa.com/a36-grade-structural-steel/ 28.  What  Are  The  Four  Main  Types  of  Steel?  -  Alliance  Steel,  https://www.alliancesteel.net/what-are-the-four-main-types-of-steel/ 29.  ASTM  A36  vs.  ASTM  A572:  Grade  Comparison  -  Leeco  Steel,  LLC,  https://www.leecosteel.com/news/post/a36-a572-grade-comparison/ 30.  Yield  Strength  of  Steel  Grades  |  PDF  |  Applied  And  Interdisciplinary  Physics  -
+  https://www.scribd.com/document/405145934/Steel-Grades-American-Standards-pdf 31.  Fire  protection  with  galvanized  steel,  https://nordicgalvanizers.com/fire-protection-with-galvanized-steel/ 32.  Metal  3D  Printing  in  Architecture  |  MX3D,  https://mx3d.com/metal-3d-printing-in-architecture-from-the-mx3d-bridge-to-structural-steel-innovation/ 33.  Steel  Interchange  -  AISC,  https://www.aisc.org/modern-steel/sections/steel-interchange/ 34.  Takenaka  Steel  Connector  -  MX3D,  https://mx3d.com/case/takenaka-steel-connector/ 35.  Mechanical  properties  of  structural  steel  -  GovInfo,  https://www.govinfo.gov/content/pkg/GOVPUB-C13-8620f9e60cbfd1c3ac9e0bf55ba3770c/pdf/GOVPUB-C13-8620f9e60cbfd1c3ac9e0bf55ba3770c.pdf
+
+--- PAGE 42 ---:
+  36.  Bridge  Steels  and  Their  Mechanical  Properties  -  AISC,  https://www.aisc.org/media/b2rltgbl/b901_sbdh_chapter1.pdf 37.  Fire  Resistance  of  Galvanized  Steel  Sections,  https://galvanizing.org.uk/galvanized-steel-fire-resistance/ 38.  Steel  Truss  Types  and  Advantages  |  PDF  -  Scribd,  https://www.scribd.com/document/528386356/BCM-5-module-1 39.  Steel  Trusses:  Types,  Advantages,  Disadvantages,  and  Uses  -  Testbook,  https://testbook.com/civil-engineering/steel-trusses-design-structure-and-types 40.  Steel  Trusses:  The  Definitive  Technical  &  Procurement  Guide  for  Industrial  Building  Projects,  https://pebsteel.com/en/steel-trusses-guide/ 41.  Steel  Building  Bracing  Systems:  Types  &  Design  Guide  -  XTD  Steel  Structure,  https://xtdsteel.com/steel-structure-building/steel-building-bracing-systems 42.  Space  Frame  Structures  -  Free,  http://freeit.free.fr/Structure%20Engineering%20HandBook/13.pdf 43.  How  is  MX3D  metal  3D  printing  used  in  architecture  and  construction?,  https://mx3d.com/how-is-mx3d-metal-3d-printing-used-in-architecture-and-construction/ 44.  Connection  and  Bracing  |  PPTX  -  Slideshare,  https://www.slideshare.net/slideshow/connection-and-bracing/50749648 45.  Portal  frames  -  SteelConstruction.info,  https://steelconstruction.info/Portal_frames 46.  Truss,  Portal,  and  Space  Frame  Overview  |  PDF  -  Scribd,  https://www.scribd.com/document/585969540/L3-truss-portal-frame-and-space-frame 47.  Digital  Fabrication  in  Architecture:  Revolutionizing  Construction  and  Design  -
+  https://www.kaarwan.com/blog/architecture/digital-fabrication-in-architecture-revolutionizing-construction-and-design?id=1479 48.  Common  AISC  Standard  Steel  Connections  Used  in  Data  Center  Structures  -
+  https://www.ideastatica.com/support-center/blog/common-aisc-standard-steel-connections-used-in-data-center-structures 49.  Simple  connections  -  SteelConstruction.info,  https://steelconstruction.info/Simple_connections 50.  Joints  in  Steel  Construction  Moment  Connections  -  SteelConstruction.info,  https://www.steelconstruction.info/images/0/08/SCI_P207.pdf 51.  design  of  extended  shear  tabs  |  aisc,  https://www.aisc.org/media/3ayfcet4/design-of-extended-shear-tabs.pdf 52.  design  of  moment  connections  for  composite  framed  structures  -  AISC,  https://www.aisc.org/media/ttdjcwjz/design-of-moment-connections-for-composite-framed-structures.pdf 53.  TYPE  OF  STEEL  TRUSS  |  PPTX  -  Slideshare,  https://www.slideshare.net/slideshow/type-of-steel-truss/238895934 54.  Large  span  structures  |  PPTX  -  Slideshare,  https://www.slideshare.net/slideshow/large-span-structures/123961541 55.  Types  of  Steel  Bracings  in  Frames  |  PDF  |  Truss  |  Beam  (Structure)  -  Scribd,
+
+--- PAGE 43 ---:
+  https://www.scribd.com/document/649615415/Steel-Bracing-in-Braced-Multi-storey-Frames 56.  King  vs.  Queen  Post  Truss  Analysis  |  PDF  -  Scribd,  https://www.scribd.com/document/479732153/king-and-queen 57.  14  Types  of  Steel  Trusses:  Design  Guide  &  Applications,  https://chinasteelbuildsales.com/types-of-steel-trusses/ 58.  Queen  Post  Roof  Truss  Mechanism  Explained:  Parts,  Diagram,  Forces  &  Tie
+  https://www.firgelliauto.com/blogs/mechanisms/queen-post-roof-truss 59.  King  Post  Trusses  vs  Queen  Post  Trusses  |  BeamCut,  https://beamcut.com/king-post-trusses-vs-queen-post-trusses/ 60.  KING  &  QUEEN  POST  TRUSS  |  PPTX  -  Slideshare,  https://www.slideshare.net/slideshow/king-queen-post-truss/239241592 61.  Queen  post  -  Wikipedia,  https://en.wikipedia.org/wiki/Queen_post 62.  3D  Printing  and  BIM:  The  Digital  Fabrication  of  a  Bridge  |  sitename  -  BIMCommunity,  https://www.bimcommunity.com/bim-projects/3d-printing-and-bim/
