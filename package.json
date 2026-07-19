@@ -1,13 +1,14 @@
 {
   "name": "ppt-monograph",
   "version": "1.0.0",
-  "description": "IIT Roorkee Structural Steel Monograph Website",
-  "main": "index.html",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "http-server -p 8080 -c-1",
-    "start": "http-server -p 8080 -c-1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "devDependencies": {
-    "http-server": "^14.1.1"
+    "vite": "^5.0.0"
   }
 }
